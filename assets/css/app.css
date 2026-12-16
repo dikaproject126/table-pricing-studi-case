@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: #843B1F;
+    background: linear-gradient(to bottom, #843B1F 50%, #ffffff 50%);
     display: flex;
     justify-content: center;
     min-height: 100vh;
@@ -17,13 +17,13 @@ body {
 .panel{
     background-color: white;
     padding: 15px 25px;
-    border-radius: 25px;
     width: 100%;
     max-width: 960px;
     display: flex;
     flex-direction: column;
     text-align: center;
     text-transform: uppercase;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 .pricing-plan ul{
@@ -105,7 +105,13 @@ body {
     .pricing-plan{
         padding: 25px 50px;
     }
+    
     .pricing-img{
         max-width: 100%;
     }
+
+    .panel{
+        border-radius: 25px;
+    }
+    
 }
