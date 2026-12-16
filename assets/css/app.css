@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    font-size: 100%;
+}
+
+body {
+    background-color: #843B1F;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.panel{
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    width: 100%;
+    max-width: 960px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.pricing-plan ul{
+    list-style: none;
+}
+
+.pricing-img{
+    margin-bottom: 25px;
+    max-width: 50%;
+}
+
+.pricing-header{
+    color: grey;
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.pricing-feature{
+    color: #843B1F;
+    margin: 20px 0 25px;
+}
+
+.pricing-feature-items{
+    padding: 15px 0;
+    border-top: 1px solid grey;
+    font-size: 12px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+}
+
+.pricing-feature-items:last-child{
+    border-bottom: 1px solid grey;
+}
+
+.pricing-price{
+    color: blue;
+    font-size: 25px;
+    display: block;
+    font-weight: 700;
+}
+
+.pricing-button{
+    border: 1px solid #843B1F;
+    border-radius: 20px;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #843B1F;
+    font-size: 15px;
+    display: inline-block;
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.pricing-button:hover{
+    background-color: #843B1F;
+    color: white;
+    transition: all ease-in 0.2s;
+}
+
+.pricing-button.is-trial{
+    background-color: #843B1F;
+    color: white;
+}
+
+.pricing-button.is-trial:hover{
+    color: #843B1F;
+    background-color: white;
+    border: 1px solid #843B1F;
+    transition: all ease-in 0.2s;
+}
+
+/* Media Query */
+@media (min-width:900px){
+    .panel{
+        flex-direction: row;
+    }
+    
+    .pricing-plan{
+        padding: 25px 50px;
+    }
+    .pricing-img{
+        max-width: 100%;
+    }
+}
